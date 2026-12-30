@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+
+}
+
+body {
+  font-family: "Work Sans", sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-items {
+  display: none;
+  list-style: none;
+  gap: 50px;
+}
+
+.nav-items li a {
+  color: #14171f;
+}
+
+.nav-items li a:hover {
+  color: #f9995d;
+}
+
+nav a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #2947a9;
+}
+
+nav a div {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+nav button {
+  background-color: #fff;
+  border: none;
+}
+
+.navbar {
+  width: 90%;
+  margin: auto;
+  padding: 10px 0;
+}
+
+@media (min-width: 768px) {
+
+  nav a {
+    color: coral;
+
+  }
+
+  nav a div {
+    font-size: 24px;
+  }
+
+}
+
+@media (min-width: 1024px) {
+  .nav-items {
+    display: flex;
+  }
+
+  .nav-items nav li a {
+    font-size: 18px;
+  }
+
+  nav button {
+    display: none;
+  }
+
+  nav a div {
+    font-size: 30px;
+  }
+
+
+}
+
+
+/* hero */
+
+
+.hero {
+  background-image: url("./images/hero/hero.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+
+.hero-heading {
+  width: 270px;
+  padding: 40px 0;
+  margin: auto;
+}
+
+
+.hero-content {
+  background-color: #3559C7;
+  color: #fff;
+  width: 288px;
+  margin: auto;
+}
+
+
+.hero-buttons {
+  background-color: #14171f;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+
+.hero-buttons button {
+  color: #fff;
+  background-color: #14171f;
+  border: none;
+  display: flex;
+  gap: 10px;
+  padding: 10px 0;
+
+
+}
+
+.hero-content-heading {
+  padding: 10px;
+  text-align: center;
+}
+.hero-content-text {
+  padding: 10px;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    background-size: cover;
+    background-position: center;
+  }
+
+
+  .hero-heading {
+    font-size: 48px;
+    width: 374px;
+    padding: 100px 0;
+    margin: 0;
+    margin-left: 50px;
+  }
+
+
+  .hero-content {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+  }
+}
+
+
+@media (min-width: 1024px) {
+  .hero-heading {
+    font-size: 60px;
+    width: 460px;
+    padding: 156px 0;
+  }
+}
+
+
+@media (min-width: 1440px) {
+  .hero-heading {
+    font-size: 72px;
+    width: 540px;
+    padding: 230px 0;
+  }
+}
+
+/* reputation */
+.reputation-heading {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 24px;
+}
+
+.reputation-cards {
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reputation-cards-content {
+  border: 2px solid rgb(241, 236, 236);
+  padding: 10px;
+  border-radius: 5px;
+  width: 288px;
+}
+
+.reputation-cards-content-heading {
+  margin: 10px 0;
+}
+
+.reputation-cards-content-text {
+  width: 255px;
+}
+
+@media (min-width: 768px) {
+  .reputation-cards {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .reputation-heading {
+    font-size: 30px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .reputation-cards {
+    gap: 50px;
+  }
+
+  .reputation-heading {
+    font-size: 36px;
+  }
+}
